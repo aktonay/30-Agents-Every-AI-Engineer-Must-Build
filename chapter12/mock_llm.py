@@ -12,6 +12,8 @@ from typing import Any
 
 from chapter12.utils import ColorLogger, graceful_fallback
 
+import utils.transport
+import utils.session
 logger = ColorLogger("MockLLM")
 
 
